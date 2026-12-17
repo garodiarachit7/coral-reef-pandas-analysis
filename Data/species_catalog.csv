@@ -1,0 +1,9 @@
+species_id,common_name,scientific_name,group,conservation_status,reef_role
+SP01,Staghorn Coral,Acropora cervicornis,Coral,Vulnerable,Builder
+SP02,Brain Coral,Diploria labyrinthiformis,Coral,Near Threatened,Builder
+SP03,Table Coral,Acropora hyacinthus,Coral,Least Concern,Builder
+SP04,Sea Turtle,Chelonia mydas,Reptile,Endangered,Grazer
+SP05,Reef Shark,Carcharhinus amblyrhynchos,Fish,Near Threatened,Predator
+SP06,Clownfish,Amphiprion ocellaris,Fish,Least Concern,Indicator
+SP07,Giant Clam,Tridacna gigas,Mollusc,Vulnerable,Filter feeder
+SP08,Parrotfish ,Scaridae spp.,Fish,Least Concern,Herbivore

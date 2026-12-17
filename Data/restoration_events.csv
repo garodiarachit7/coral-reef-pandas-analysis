@@ -1,0 +1,61 @@
+event_id,site_id,event_date,activity,coral_fragments_planted,volunteers,cost_usd,outcome
+R001,S003,2024-05-22,Bleaching response,50,7,117.55,Successful
+R002,S007,2024-03-08,Coral planting,0,16,966.03,Needs follow-up
+R003,S007,2025-02-20,Nursery maintenance,150,2,673.11,Partial
+R004,S008,2024-06-25,Debris removal,150,9,804.6,Successful
+R005,S005,2025-03-22,Coral planting,0,15,,Pending
+R006,S005,2025-10-09,Debris removal,75,18,1426.45,Successful
+R007,S009,2024-10-06,Coral planting,0,6,1700.94,Successful
+R008,S009,2025-02-21,Coral planting,0,13,118.3,Partial
+R009,S010,2025-05-18,Coral planting,150,5,1114.36,Successful
+R010,S005,2024-06-06,Bleaching response,0,3,1393.81,Successful
+R011,S006,2025-10-05,Nursery maintenance,25,8,569.87,Needs follow-up
+R012,S004,2024-07-10,coral planting ,0,17,1434.6,Successful
+R013,S007,2025-08-08,Debris removal,75,13,1167.65,Needs follow-up
+R014,S002,2025-05-03,Coral planting,25,10,1678.16,Pending
+R015,S006,2024-05-31,Nursery maintenance,50,6,1767.33,Partial
+R016,S003,2025-06-15,Bleaching response,150,4,152.84,Needs follow-up
+R017,S007,2024-07-06,Nursery maintenance,50,6,845.29,Needs follow-up
+R018,S011,2025-03-25,Coral planting,75,4,,Pending
+R019,S012,2025-11-14,Debris removal,0,5,332.4,Successful
+R020,S006,2025-11-10,Bleaching response,0,13,658.41,Successful
+R021,S001,2025-09-18,Nursery maintenance,150,4,1778.75,Partial
+R022,S003,2025-01-16,Bleaching response,100,2,107.92,Partial
+R023,S002,2025-02-27,Nursery maintenance,75,11,858.31,Successful
+R024,S010,2024-09-12,Coral planting,25,6,1529.37,Partial
+R025,S012,2025-10-20,Bleaching response,0,9,637.11,Successful
+R026,S007,2025-01-05,Bleaching response,100,4,905.25,Pending
+R027,S003,2025-07-15,Nursery maintenance,100,5,1762.24,Successful
+R028,S001,2024-10-20,Bleaching response,0,9,896.79,Successful
+R029,S012,2025-06-25,Coral planting,50,13,305.18,Successful
+R030,S004,2024-07-24,Bleaching response,50,9,168.96,Successful
+R031,S002,2025-06-20,Coral planting,25,11,1706.12,Successful
+R032,S003,2024-03-30,Bleaching response,150,10,537.19,Successful
+R033,S004,2024-05-08,Coral planting,0,6,,Successful
+R034,S008,2024-10-15,Nursery maintenance,0,6,236.01,Successful
+R035,S011,2025-01-08,Bleaching response,0,9,808.69,Successful
+R036,S004,2025-06-06,Coral planting,75,2,1679.78,Successful
+R037,S009,2024-10-20,Coral planting,75,13,944.15,Successful
+R038,S001,2024-03-12,Bleaching response,150,12,1750.35,Successful
+R039,S001,2024-09-28,Coral planting,50,7,525.2,Successful
+R040,S001,2024-12-11,Nursery maintenance,0,8,947.82,Successful
+R041,S012,2025-02-17,Bleaching response,25,7,1558.39,Successful
+R042,S007,2025-04-23,Nursery maintenance,0,13,850.99,Needs follow-up
+R043,S010,2024-08-08,Debris removal,75,14,560.72,Pending
+R044,S001,2025-04-01,Debris removal,75,3,1551.42,Pending
+R045,S001,2025-04-15,Nursery maintenance,100,9,750.61,Partial
+R046,S011,2025-07-18,Nursery maintenance,0,2,992.84,Partial
+R047,S002,2025-02-03,Nursery maintenance,0,9,1759.63,Successful
+R048,S002,2025-08-09,Coral planting,0,6,400.75,Needs follow-up
+R049,S007,2024-07-23,Nursery maintenance,25,7,598.41,Needs follow-up
+R050,S008,2025-06-06,Nursery maintenance,25,9,133.44,Needs follow-up
+R051,S003,2024-03-30,Nursery maintenance,100,7,753.96,Needs follow-up
+R052,S006,2024-05-06,Coral planting,100,8,424.32,Successful
+R053,S009,2025-09-14,Nursery maintenance,0,15,1249.66,Needs follow-up
+R054,S006,2025-01-03,Nursery maintenance,0,15,391.87,Needs follow-up
+R055,S005,2025-04-08,Coral planting,50,2,1240.68,Successful
+R056,S001,2025-03-28,Bleaching response,0,8,533.18,Pending
+R057,S006,2025-05-26,Nursery maintenance,0,16,690.97,Successful
+R058,S010,2024-08-07,Debris removal,100,11,680.04,Pending
+R059,S008,2024-06-24,Nursery maintenance,75,5,1312.81,Needs follow-up
+R060,S011,2024-03-28,Nursery maintenance,50,12,882.4,Successful

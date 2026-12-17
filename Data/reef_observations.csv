@@ -1,0 +1,182 @@
+observation_id,site_id,species_id,survey_date,observer,count_observed,avg_size_cm,visibility_m,survey_method,notes
+O0001,S002,SP01,2025-09-16,Asha,1.0,37.0,13.2,Photo,Low visibility
+O0002,S010,SP06,2025-01-21,Farah,3.0,16.2,18.5,Drone,Low visibility
+O0003,S008,SP03,2025-03-13,Farah,12.0,16.9,13.0,Drone,  Healthy patch  
+O0004,S006,SP03,2025-03-05,Asha,48.0,34.7,9.9,Drone,Bleaching signs
+O0005,S006,SP02,2025-10-31,Evan,25.0,22.5,13.8,Transect,Low visibility
+O0006,S011,SP06,2025-01-20,,39.0,35.2,18.2,Drone,Bleaching signs
+O0007,S002,SP03,2025-06-06,Evan,23.0,20.5,10.1,Transect,  Healthy patch  
+O0008,S009,SP01,2025-08-04,Asha,10.0,,10.4,Drone,coral bleaching
+O0009,S003,SP01,2025-07-08,Chloe,21.0,25.1,16.2,Photo,Low visibility
+O0010,S002,SP08,2025-09-06,Diego,5.0,26.1,13.1,Drone,Low visibility
+O0011,S007,SP08,2025-10-21,Evan,42.0,36.5,16.6,Transect,Bleaching signs
+O0012,S012,SP06,2025-05-24,Chloe,10.0,21.1,13.9,Transect,
+O0013,S009,SP02,2025-10-30,Farah,21.0,16.5,16.8,Photo,coral bleaching
+O0014,S010,SP08,2025-04-27,Evan,53.0,20.4,,Transect,Juveniles present
+O0015,S009,SP06,2025-12-26,Ben,32.0,27.6,14.0,Drone,Low visibility
+O0016,S010,SP06,2025-07-04,Evan,25.0,11.5,13.2,Photo,coral bleaching
+O0017,S007,SP03,2025-09-26,Evan,30.0,29.1,9.1,Transect,coral bleaching
+O0018,S002,SP02,2025-11-16,Chloe,43.0,19.7,7.7,Transect,Low visibility
+O0019,S011,SP01,2025-10-17,Evan,,33.2,16.7,Photo,Juveniles present
+O0020,S006,SP08,2025-11-07,Farah,35.0,4.8,12.6,Transect,coral bleaching
+O0021,S007,SP03,2025-07-15,Evan,48.0,17.7,9.9,Drone,coral bleaching
+O0022,S005,SP02,2025-01-16,Evan,31.0,10.5,13.6,Drone,No notable change
+O0023,S003,SP02,2025-06-29,Diego,25.0,,18.5,Transect,Healthy patch
+O0024,S012,SP05,2025-03-08,Ben,8.0,26.0,4.9,Transect,Low visibility
+O0025,S010,SP01,2025-11-21,Evan,14.0,22.6,8.0,Photo,No notable change
+O0026,S008,SP08,2025-03-28,Chloe,52.0,22.0,10.3,Transect,
+O0027,S005,SP06,2025-03-25,Diego,30.0,22.7,19.8,Transect,No notable change
+O0028,S010,SP06,2025-04-02,Ben,17.0,25.6,15.1,Transect,Juveniles present
+O0029,S007,SP03,2025-08-23,Ben,23.0,15.9,17.1,Transect,No notable change
+O0030,S006,SP05,2025-07-28,Asha,32.0,29.7,9.4,Photo,Bleaching signs
+O0031,S006,SP05,2025-12-13,Farah,30.0,29.3,9.5,Photo,Healthy patch
+O0032,S003,SP06,2025-06-01,Asha,38.0,27.1,15.8,Transect,coral bleaching
+O0033,S002,SP01,2025-04-14,Asha,14.0,28.5,14.2,Transect,
+O0034,S007,SP03,2025-01-18,Farah,36.0,26.4,16.2,Drone,  Healthy patch  
+O0035,S011,SP01,2025-01-03,Diego,24.0,40.3,13.2,Photo,No notable change
+O0036,S001,SP04,2025-05-17,Chloe,51.0,23.3,,Transect,Healthy patch
+O0037,S011,SP02,2025-12-04,Evan,9.0,21.5,14.6,Transect,
+O0038,S010,SP01,2025-07-11,Chloe,9.0,18.0,17.1,Transect,Low visibility
+O0039,S004,SP01,2025-11-23,Asha,25.0,15.7,17.2,Transect,Juveniles present
+O0040,S008,SP05,2025-02-07,Evan,28.0,14.0,7.5,Photo,
+O0041,S002,SP01,2025-02-04,Ben,38.0,16.9,5.0,Drone,coral bleaching
+O0042,S010,SP08,2025-11-01,Diego,22.0,23.4,18.0,Photo,coral bleaching
+O0043,S009,SP05,2025-02-08,,50.0,26.7,18.8,Drone,Juveniles present
+O0044,S005,SP03,2025-01-19,Farah,26.0,24.4,9.9,Photo,
+O0045,S001,SP05,2025-05-28,Chloe,7.0,17.9,6.6,Transect,Low visibility
+O0046,S012,SP01,2025-12-04,Evan,7.0,31.2,14.4,Drone,No notable change
+O0047,S006,SP08,2025-09-09,Diego,53.0,29.9,17.7,Transect,  Healthy patch  
+O0048,S011,SP04,2025-02-06,Chloe,8.0,22.7,21.2,Drone,coral bleaching
+O0049,S009,SP07,2025-11-02,Asha,52.0,18.8,16.1,Transect,Bleaching signs
+O0050,S010,SP01,2025-11-04,Chloe,16.0,,12.5,Transect,Juveniles present
+O0051,S010,SP04,2025-10-20,Diego,6.0,25.5,10.4,Transect,Juveniles present
+O0052,S003,SP04,2025-11-26,Farah,17.0,12.4,14.0,Drone,
+O0053,S005,SP08,2025-03-29,Asha,34.0,23.5,12.8,Photo,coral bleaching
+O0054,S006,SP05,2025-12-24,Evan,24.0,26.1,9.9,Transect,Juveniles present
+O0055,S006,SP04,2025-04-28,Farah,43.0,16.8,22.2,Transect,coral bleaching
+O0056,S001,SP02,2025-10-20,Farah,33.0,25.5,21.1,Drone,coral bleaching
+O0057,S007,SP02,2025-07-31,Chloe,22.0,12.4,18.5,Transect,Low visibility
+O0058,S002,SP04,2025-10-12,Asha,35.0,34.7,10.3,Transect,Low visibility
+O0059,S009,SP03,2025-08-18,Ben,53.0,34.0,17.4,Photo,
+O0060,S009,SP01,2025-08-23,Farah,23.0,22.0,16.6,Photo,No notable change
+O0061,S012,SP07,2025-08-13,Farah,9.0,26.9,15.8,Transect,Bleaching signs
+O0062,S009,SP08,2025-10-12,Diego,23.0,4.7,19.0,Drone,coral bleaching
+O0063,S005,SP01,2025-09-27,Asha,46.0,14.7,16.5,Transect,No notable change
+O0064,S012,SP05,2025-02-19,Asha,12.0,21.6,17.0,Transect,No notable change
+O0065,S005,SP01,2025-10-29,Chloe,52.0,15.4,16.5,Transect,coral bleaching
+O0066,S004,SP06,2025-07-15,Diego,32.0,29.7,15.4,Photo,
+O0067,S011,SP02,2025-04-28,Asha,33.0,40.0,6.9,Transect,Juveniles present
+O0068,S005,SP06,2025-07-07,Evan,18.0,14.6,14.3,Photo,Low visibility
+O0069,S001,SP06,2025-12-19,Diego,50.0,17.3,11.8,Transect,Bleaching signs
+O0070,S006,SP06,2025-11-10,Asha,2.0,25.9,8.9,Transect,coral bleaching
+O0071,S010,SP01,2025-11-01,Asha,17.0,36.9,20.7,Drone,Low visibility
+O0072,S003,SP08,2025-06-18,Chloe,23.0,14.2,20.9,Transect,Juveniles present
+O0073,S006,SP02,2025-10-14,Evan,26.0,26.0,19.4,Transect,coral bleaching
+O0074,S002,SP01,2025-05-21,Evan,26.0,38.6,15.0,Drone,Low visibility
+O0075,S009,SP05,2025-09-08,Chloe,8.0,10.8,19.4,Transect,Low visibility
+O0076,S006,SP03,2025-08-22,Ben,13.0,13.8,14.0,Drone,Low visibility
+O0077,S004,SP07,2025-04-02,Farah,,20.6,14.8,Transect,Juveniles present
+O0078,S003,SP07,2025-04-08,Chloe,31.0,19.8,9.6,Photo,Bleaching signs
+O0079,S007,SP02,2025-01-23,Ben,19.0,30.5,15.6,Transect,  Healthy patch  
+O0080,S009,SP08,2025-02-21,Chloe,31.0,25.9,14.2,Transect,Healthy patch
+O0081,S012,SP02,2025-06-08,Asha,32.0,9.8,8.8,Transect,Juveniles present
+O0082,S006,SP04,2025-06-24,Ben,38.0,28.1,13.8,Transect,coral bleaching
+O0083,S002,SP02,2025-03-02,Diego,30.0,19.4,13.7,Photo,Bleaching signs
+O0084,S010,SP08,2025-06-02,Farah,35.0,34.2,21.2,Transect,coral bleaching
+O0085,S008,SP01,2025-08-09,Evan,32.0,19.0,17.6,Photo,coral bleaching
+O0086,S009,SP01,2025-03-26,Evan,36.0,18.9,14.0,Transect,coral bleaching
+O0087,S002,SP03,2025-05-04,Diego,34.0,28.3,15.0,Transect,Juveniles present
+O0088,S004,SP08,2025-05-15,Asha,18.0,30.1,14.2,Drone,Healthy patch
+O0089,S010,SP08,2025-07-04,Chloe,14.0,,13.2,Transect,
+O0090,S010,SP06,2025-05-14,Farah,43.0,10.5,9.7,Drone,Juveniles present
+O0091,S006,SP08,2025-09-26,Asha,19.0,28.3,,Transect,  Healthy patch  
+O0092,S010,SP08,2025-04-30,Farah,30.0,15.7,11.0,Drone,Bleaching signs
+O0093,S011,SP04,2025-06-08,Evan,11.0,25.9,9.0,Photo,Bleaching signs
+O0094,S005,SP02,2025-05-19,Ben,24.0,12.6,16.0,Transect,  Healthy patch  
+O0095,S011,SP06,2025-03-08,Evan,29.0,27.6,15.6,Photo,
+O0096,S004,SP06,2025-09-08,Farah,34.0,17.5,6.9,Photo,  Healthy patch  
+O0097,S003,SP03,2025-03-27,Asha,29.0,13.7,13.5,Photo,  Healthy patch  
+O0098,S009,SP01,2025-04-19,Asha,20.0,29.7,18.0,Transect,Bleaching signs
+O0099,S008,SP06,2025-10-17,Diego,52.0,25.9,18.2,Photo,
+O0100,S002,SP02,2025-12-13,Farah,28.0,19.1,18.1,Transect,coral bleaching
+O0101,S010,SP08,2025-09-02,Asha,44.0,35.6,14.2,Drone,Bleaching signs
+O0102,S003,SP02,2025-12-01,Diego,40.0,20.5,10.6,Photo,Bleaching signs
+O0103,S010,SP01,2025-11-08,Asha,31.0,24.3,9.7,Photo,  Healthy patch  
+O0104,S001,SP07,2025-06-25,Diego,48.0,26.2,15.4,Transect,Juveniles present
+O0105,S010,SP01,2025-10-09,Diego,7.0,19.0,15.5,Photo,  Healthy patch  
+O0106,S010,SP01,2025-04-30,Asha,50.0,27.8,19.1,Transect,Bleaching signs
+O0107,S010,SP05,2025-06-18,Evan,46.0,19.7,18.4,Transect,Juveniles present
+O0108,S008,SP08,2025-07-15,Farah,28.0,20.7,13.5,Drone,Juveniles present
+O0109,S006,SP01,2025-12-17,Farah,40.0,34.9,9.0,Transect,Juveniles present
+O0110,S009,SP02,2025-11-06,Asha,29.0,15.7,12.7,Photo,coral bleaching
+O0111,S004,SP06,2025-06-28,Ben,15.0,4.7,14.9,Drone,
+O0112,S010,SP08,2025-08-27,,44.0,36.9,13.2,Drone,
+O0113,S007,SP04,2025-03-15,Chloe,14.0,44.4,11.7,Transect,coral bleaching
+O0114,S006,SP01,2025-10-21,Asha,17.0,20.8,15.0,Transect,Bleaching signs
+O0115,S007,SP01,2025-07-21,Farah,29.0,8.5,12.0,Photo,
+O0116,S007,SP02,2025-07-14,Evan,46.0,21.5,11.5,Transect,No notable change
+O0117,S001,SP01,2025-10-07,Evan,21.0,21.7,15.2,Drone,No notable change
+O0118,S002,SP06,2025-08-20,Ben,27.0,22.5,12.4,Transect,coral bleaching
+O0119,S003,SP01,2025-01-27,Asha,3.0,15.1,15.0,Transect,  Healthy patch  
+O0120,S002,SP04,2025-04-16,Farah,7.0,28.6,15.1,Photo,
+O0121,S006,SP06,2025-03-06,Ben,4.0,28.2,9.4,Drone,No notable change
+O0122,S009,SP05,2025-09-26,Diego,4.0,,12.1,Transect,No notable change
+O0123,S008,SP01,2025-01-13,Farah,47.0,29.6,19.8,Photo,coral bleaching
+O0124,S006,SP07,2025-03-15,Asha,46.0,40.4,9.4,Transect,Juveniles present
+O0125,S011,SP06,2025-08-07,Asha,45.0,25.4,5.5,Transect,Juveniles present
+O0126,S007,SP06,2025-09-11,Asha,4.0,21.3,6.6,Drone,coral bleaching
+O0127,S001,SP01,2025-07-03,Asha,5.0,22.9,14.1,Transect,Healthy patch
+O0128,S010,SP01,2025-11-11,Asha,16.0,28.9,14.1,Photo,Juveniles present
+O0129,S007,SP08,2025-12-02,Evan,31.0,10.2,13.5,Drone,coral bleaching
+O0130,S008,SP03,2025-02-18,Diego,19.0,25.3,18.9,Transect,
+O0131,S007,SP02,2025-12-14,Farah,27.0,20.9,3.3,Transect,No notable change
+O0132,S007,SP04,2025-08-13,Evan,10.0,38.8,15.6,Photo,Low visibility
+O0133,S002,SP06,2025-08-21,Farah,40.0,22.6,20.2,Drone,Low visibility
+O0134,S007,SP08,2025-02-04,Ben,17.0,37.3,9.5,Photo,coral bleaching
+O0135,S010,SP02,2025-08-15,Ben,4.0,15.2,12.5,Transect,No notable change
+O0136,S004,SP08,2025-09-22,Farah,41.0,28.7,11.0,Transect,Healthy patch
+O0137,S008,SP01,2025-07-31,Ben,49.0,26.6,10.4,Transect,No notable change
+O0138,S001,SP05,2025-01-31,Asha,1.0,17.0,12.7,Transect,Low visibility
+O0139,S005,SP06,2025-07-10,Evan,24.0,25.4,19.7,Drone,coral bleaching
+O0140,S006,SP01,2025-12-08,Evan,45.0,33.7,21.3,Drone,
+O0141,S012,SP01,2025-09-22,Farah,39.0,21.4,12.7,Transect,
+O0142,S003,SP03,2025-02-20,Farah,47.0,10.5,21.6,Drone,No notable change
+O0143,S004,SP08,2025-12-17,Asha,23.0,23.9,14.1,Drone,Juveniles present
+O0144,S005,SP05,2025-12-16,Evan,21.0,16.8,21.0,Transect,Low visibility
+O0145,S012,SP08,2025-03-03,Farah,39.0,21.3,13.6,Photo,Bleaching signs
+O0146,S011,SP07,2025-10-20,Evan,9.0,23.3,14.5,Photo,
+O0147,S001,SP03,2025-05-29,Evan,13.0,10.4,15.5,Drone,  Healthy patch  
+O0148,S003,SP07,2025-08-05,Farah,33.0,11.1,26.7,Transect,  Healthy patch  
+O0149,S010,SP01,2025-06-12,Chloe,37.0,27.9,17.4,Drone,Juveniles present
+O0150,S001,SP01,2025-10-13,Asha,7.0,19.8,11.2,Drone,Juveniles present
+O0151,S011,SP07,2025-12-30,Chloe,28.0,3.5,17.9,Transect,  Healthy patch  
+O0152,S004,SP07,2025-10-18,Ben,20.0,30.3,12.6,Photo,No notable change
+O0153,S012,SP02,2025-12-06,Asha,28.0,26.2,12.0,Transect,coral bleaching
+O0154,S004,SP04,2025-12-12,Asha,52.0,18.3,17.6,Transect,Low visibility
+O0155,S006,SP05,2025-02-02,Evan,5.0,13.5,14.1,Drone,Low visibility
+O0156,S008,SP08,2025-04-03,Diego,54.0,30.7,15.1,Photo,coral bleaching
+O0157,S002,SP05,2025-09-21,Diego,25.0,26.8,14.1,Transect,  Healthy patch  
+O0158,S007,SP03,2025-08-04,Evan,42.0,43.1,15.3,Drone,Juveniles present
+O0159,S007,SP03,2025-01-19,Diego,23.0,27.4,15.7,Transect,  Healthy patch  
+O0160,S010,SP03,2025-02-04,Diego,17.0,27.1,6.3,Transect,Bleaching signs
+O0161,S012,SP06,2025-07-09,Asha,42.0,22.7,16.7,Transect,Low visibility
+O0162,S008,SP08,2025-08-13,Farah,38.0,30.5,10.1,Drone,
+O0163,S005,SP03,2025-03-03,Chloe,8.0,29.0,8.2,Transect,
+O0164,S005,SP02,2025-03-04,Asha,39.0,34.0,13.8,Drone,
+O0165,S006,SP02,2025-02-17,Evan,41.0,19.8,14.3,Drone,Juveniles present
+O0166,S010,SP06,2025-07-26,Evan,21.0,20.5,11.2,Transect,  Healthy patch  
+O0167,S004,SP07,2025-01-03,Asha,50.0,20.2,17.3,Transect,
+O0168,S003,SP01,2025-07-28,Ben,35.0,30.3,8.6,Drone,
+O0169,S005,SP01,2025-06-23,Asha,19.0,36.0,12.4,Transect,Healthy patch
+O0170,S001,SP05,2025-06-20,Ben,1.0,20.3,11.7,Photo,coral bleaching
+O0171,S002,SP01,2025-09-05,Asha,37.0,20.6,13.8,Photo,
+O0172,S002,SP07,2025-07-10,Evan,12.0,26.5,15.1,Transect,  Healthy patch  
+O0173,S010,SP02,2025-09-23,Diego,41.0,22.0,10.0,Drone,Bleaching signs
+O0174,S009,SP01,2025-10-06,Farah,29.0,31.6,16.9,Transect,  Healthy patch  
+O0175,S009,SP08,2025-12-02,Evan,26.0,6.0,14.3,Transect,Healthy patch
+O0176,S006,SP01,2025-10-19,Diego,9.0,17.4,6.4,Drone,Low visibility
+O0177,S009,SP02,2025-07-08,Diego,39.0,17.7,6.2,Photo,coral bleaching
+O0178,S002,SP01,2025-06-29,Asha,9.0,5.4,14.0,Photo,Low visibility
+O0179,S011,SP01,2025-03-28,Asha,23.0,16.3,13.1,Drone,coral bleaching
+O0180,S007,SP01,2025-08-07,Diego,46.0,16.7,13.6,Transect,Bleaching signs
+O0011,S007,SP08,2025-10-21,Evan,42.0,36.5,16.6,Transect,Bleaching signs

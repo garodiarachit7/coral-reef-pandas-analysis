@@ -1,0 +1,121 @@
+visit_id,site_id,visit_date,visitor_group,people_count,purpose,satisfaction_score
+V0001,S004,2025-09-21,Tour operator,21,Restoration support,2.0
+V0002,S008,2025-12-31,Local community,15,Recreation,4.0
+V0003,S002,2025-10-06,Research Team ,5,Education,4.0
+V0004,S001,2025-06-16,Local community,11,Restoration support,4.0
+V0005,S009,2025-04-25,Tour operator,9,Restoration support,1.0
+V0006,S010,2025-11-15,Local community,21,Education,4.0
+V0007,S009,2025-04-04,Tour operator,9,Recreation,2.0
+V0008,S010,2025-06-26,Research Team ,5,Monitoring,4.0
+V0009,S010,2025-10-09,Tour operator,19,Education,4.0
+V0010,S008,2025-12-03,Research Team ,12,Recreation,4.0
+V0011,S007,2025-12-03,Research team,4,Monitoring,5.0
+V0012,S011,2025-02-02,Research team,18,Restoration support,3.0
+V0013,S005,2025-11-24,Research team,7,Restoration support,1.0
+V0014,S002,2025-02-11,Tour operator,22,Education,4.0
+V0015,S010,2025-08-02,Local community,21,Education,
+V0016,S004,2025-12-06,School group,10,Monitoring,1.0
+V0017,S012,2025-08-28,Research team,15,Recreation,1.0
+V0018,S005,2025-12-12,Research Team ,15,Monitoring,2.0
+V0019,S011,2025-05-06,Local community,17,Education,5.0
+V0020,S001,2025-04-25,Local community,3,Recreation,3.0
+V0021,S008,2025-04-30,Tour operator,9,Recreation,5.0
+V0022,S006,2025-05-10,Tour operator,6,Recreation,5.0
+V0023,S006,2025-09-07,Research team,18,Monitoring,3.0
+V0024,S004,2025-06-15,Research team,3,Restoration support,4.0
+V0025,S012,2025-09-27,Research Team ,14,Recreation,2.0
+V0026,S005,2025-06-01,School group,19,Restoration support,1.0
+V0027,S011,2025-04-23,Local community,24,Education,2.0
+V0028,S006,2025-03-11,Local community,8,Restoration support,3.0
+V0029,S001,2025-07-21,School group,2,Education,1.0
+V0030,S011,2025-11-24,School group,19,Restoration support,2.0
+V0031,S003,2025-11-10,Local community,2,Monitoring,1.0
+V0032,S004,2025-04-03,Research team,3,Monitoring,4.0
+V0033,S011,2025-06-24,Tour operator,25,Recreation,5.0
+V0034,S011,2025-09-15,Research Team ,22,Recreation,5.0
+V0035,S012,2025-08-12,Local community,18,Recreation,2.0
+V0036,S006,2025-01-25,Local community,22,Education,3.0
+V0037,S010,2025-08-04,Research team,3,Restoration support,5.0
+V0038,S004,2025-01-15,Research team,4,Education,3.0
+V0039,S009,2025-02-12,School group,9,Recreation,2.0
+V0040,S007,2025-08-27,School group,2,Restoration support,2.0
+V0041,S001,2025-02-07,Research team,23,Recreation,4.0
+V0042,S006,2025-05-04,Research Team ,3,Recreation,3.0
+V0043,S006,2025-08-03,Research team,15,Restoration support,5.0
+V0044,S004,2025-08-28,Local community,22,Restoration support,5.0
+V0045,S005,2025-06-12,Tour operator,19,Education,1.0
+V0046,S007,2025-02-04,Local community,7,Education,
+V0047,S001,2025-10-19,School group,13,Monitoring,2.0
+V0048,S002,2025-12-13,School group,15,Recreation,3.0
+V0049,S010,2025-11-21,Local community,20,Restoration support,2.0
+V0050,S005,2025-10-01,School group,12,Education,2.0
+V0051,S008,2025-05-27,Local community,8,Education,2.0
+V0052,S007,2025-11-16,Research team,21,Monitoring,1.0
+V0053,S007,2025-06-28,Research team,23,Education,4.0
+V0054,S005,2025-02-19,Local community,13,Monitoring,1.0
+V0055,S006,2025-11-07,Local community,2,Restoration support,2.0
+V0056,S010,2025-04-27,Research team,14,Recreation,1.0
+V0057,S012,2025-12-09,Research Team ,23,Monitoring,1.0
+V0058,S004,2025-05-15,Research team,25,Monitoring,2.0
+V0059,S009,2025-11-14,Research Team ,11,Restoration support,5.0
+V0060,S012,2025-07-16,Local community,5,Restoration support,5.0
+V0061,S001,2025-06-20,Research Team ,15,Restoration support,2.0
+V0062,S010,2025-04-19,Research Team ,21,Monitoring,3.0
+V0063,S006,2025-11-02,School group,24,Monitoring,5.0
+V0064,S012,2025-01-23,Local community,3,Monitoring,2.0
+V0065,S007,2025-06-21,School group,8,Restoration support,5.0
+V0066,S011,2025-05-15,Tour operator,13,Restoration support,1.0
+V0067,S002,2025-07-18,School group,4,Restoration support,2.0
+V0068,S002,2025-04-03,Tour operator,23,Monitoring,2.0
+V0069,S012,2025-08-31,Research Team ,4,Monitoring,1.0
+V0070,S007,2025-05-21,Tour operator,17,Restoration support,5.0
+V0071,S007,2025-03-10,Research team,24,Restoration support,5.0
+V0072,S003,2025-03-13,School group,18,Recreation,2.0
+V0073,S003,2025-09-12,Local community,20,Monitoring,5.0
+V0074,S010,2025-04-06,Tour operator,8,Monitoring,4.0
+V0075,S004,2025-04-23,Tour operator,21,Monitoring,5.0
+V0076,S008,2025-08-17,Tour operator,12,Recreation,5.0
+V0077,S004,2025-05-01,School group,3,Restoration support,3.0
+V0078,S004,2025-05-22,Tour operator,10,Recreation,1.0
+V0079,S002,2025-03-31,Local community,10,Education,
+V0080,S012,2025-05-07,Research Team ,14,Restoration support,4.0
+V0081,S012,2025-09-10,Local community,8,Monitoring,5.0
+V0082,S002,2025-07-14,Research Team ,13,Restoration support,5.0
+V0083,S005,2025-12-31,Research Team ,12,Restoration support,1.0
+V0084,S007,2025-10-09,Research team,9,Recreation,3.0
+V0085,S005,2025-01-07,School group,18,Restoration support,1.0
+V0086,S009,2025-05-19,School group,9,Recreation,1.0
+V0087,S004,2025-04-16,Research team,20,Education,5.0
+V0088,S001,2025-08-03,Research team,8,Education,5.0
+V0089,S005,2025-04-07,Local community,22,Restoration support,5.0
+V0090,S008,2025-12-19,School group,10,Recreation,5.0
+V0091,S003,2025-04-20,Research team,2,Monitoring,4.0
+V0092,S010,2025-07-10,School group,5,Restoration support,3.0
+V0093,S001,2025-02-14,School group,21,Monitoring,5.0
+V0094,S001,2025-11-29,Research team,22,Recreation,3.0
+V0095,S007,2025-11-29,Research team,7,Monitoring,4.0
+V0096,S007,2025-10-17,Local community,16,Recreation,2.0
+V0097,S004,2025-05-09,Research Team ,15,Education,4.0
+V0098,S004,2025-01-22,Tour operator,5,Education,5.0
+V0099,S001,2025-09-17,Local community,12,Recreation,4.0
+V0100,S008,2025-06-06,Research Team ,18,Restoration support,3.0
+V0101,S005,2025-12-28,Research Team ,25,Education,1.0
+V0102,S002,2025-09-12,Research team,22,Restoration support,1.0
+V0103,S005,2025-07-16,Research Team ,4,Education,4.0
+V0104,S012,2025-12-27,Research team,7,Monitoring,4.0
+V0105,S004,2025-10-20,Research team,12,Monitoring,4.0
+V0106,S011,2025-06-17,Tour operator,5,Monitoring,5.0
+V0107,S004,2025-01-07,Local community,15,Recreation,3.0
+V0108,S003,2025-02-03,Research team,2,Recreation,5.0
+V0109,S004,2025-06-11,School group,4,Education,4.0
+V0110,S004,2025-07-25,School group,3,Education,2.0
+V0111,S002,2025-01-12,School group,9,Restoration support,5.0
+V0112,S008,2025-02-16,Research Team ,20,Recreation,1.0
+V0113,S005,2025-09-15,School group,6,Monitoring,3.0
+V0114,S009,2025-10-02,School group,25,Monitoring,5.0
+V0115,S006,2025-01-11,Research team,8,Education,4.0
+V0116,S006,2025-07-05,Research team,3,Education,5.0
+V0117,S006,2025-01-30,Research team,10,Restoration support,1.0
+V0118,S002,2025-09-22,Tour operator,19,Recreation,3.0
+V0119,S009,2025-11-01,Tour operator,4,Restoration support,4.0
+V0120,S002,2025-11-14,Tour operator,3,Recreation,4.0

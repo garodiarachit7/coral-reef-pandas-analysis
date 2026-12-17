@@ -1,0 +1,13 @@
+site_id,site_name,island,reef_type,protection_status,depth_m,latitude,longitude
+S001,Blue Haven,North,Fringing,Protected,4.5,-8.1,125.1
+S002,Turtle Point,North,Barrier,Unprotected,8.0,-8.3,125.4
+S003,Moon Reef,East,Atoll,Protected,12.5,-7.9,126.0
+S004,Coral Garden,East,Fringing,Community,6.0,-7.7,126.3
+S005,Manta Bay,South,Fringing,Protected,9.5,-8.6,124.8
+S006,Lagoon Edge,South,Barrier,Unprotected,3.0,-8.8,124.5
+S007,Shark Ridge,West,Atoll,Protected,15.0,-7.4,126.8
+S008,Pearl Shelf,West,Fringing,Community,7.5,-7.2,127.0
+S009,Seagrass Cove,North,Fringing,Protected,5.0,-8.0,125.7
+S010,Sunset Atoll,East,Barrier,Unprotected,11.0,-7.6,126.5
+S011,Drift Reef,South,Atoll,Protected,13.5,-8.5,124.9
+S012,Kelp Gate,West,Fringing,Community,6.5,-7.3,127.2
